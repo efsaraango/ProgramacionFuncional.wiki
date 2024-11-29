@@ -66,3 +66,185 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 Para poder llamar la función `integracion` de la siguiente manera:
 
 `integracion(f, a , b)`
+### Cálculo del error que se presenta en cada aproximación
+Para poder calcular el error se creó una función llamada `margenerror` que recibe 2 parámetros, el valor deseado, y el valor obtenido con la función `integracion`
+
+El error es igual al valor 
+
+```scala
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido) // math.abs devuelve el valor absoluto
+}
+```
+Para finalizar, llamaremos a esta función del siguiente modo:
+
+```scala
+calcularError(7.33, integracion(a,b,f))
+```
+
+### Ejercicio 1
+
+![image](https://github.com/user-attachments/assets/13f62d7d-ddd4-45b6-a3fa-cda8bff02b26)
+
+```scala
+// Definición de la función integracion
+def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  // Calcular el punto medio
+  val xMedio = (a + b) / 2
+  // Aplicar la fórmula de Simpson 1/3
+  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  resultado
+}
+
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido)
+}
+```
+```scala
+def f(x: Double): Double= -x*x+8*x-12
+integracion(f, 3, 5)
+calcularError(7.5, integracion(f, 3 , 5))
+```
+
+### Ejercicio 2
+
+![image](https://github.com/user-attachments/assets/e822c574-7384-4e1c-afa0-5e43588367ae)
+
+```scala
+// Definición de la función integracion
+def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  // Calcular el punto medio
+  val xMedio = (a + b) / 2
+  // Aplicar la fórmula de Simpson 1/3
+  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  resultado
+}
+
+// Función para calcular el error absoluto
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido)
+}
+```
+```scala
+def f2(x: Double): Double= 3 * Math.pow(x,2)
+integracion(f2, 0, 2)
+calcularError(8, integracion(f2,0,2))
+```
+### Ejercicio 3
+
+![image](https://github.com/user-attachments/assets/7f8974c6-6d4f-4d1c-afec-7e06ee5e2140)
+```scala
+// Definición de la función integracion
+def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  // Calcular el punto medio
+  val xMedio = (a + b) / 2
+  // Aplicar la fórmula de Simpson 1/3
+  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  resultado
+}
+
+// Función para calcular el error absoluto
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido)
+}
+```
+```scala
+def f3(x: Double): Double= x + (2 * math.pow(x,2)) - (math.pow(x,3)) + (5 *math.pow(x,4))
+integracion(f3,-1,1)
+calcularError(3.333, integracion(f3,-1,1))
+```
+### Ejercicio 4
+
+![image](https://github.com/user-attachments/assets/1bc9387b-fe6c-4667-91f6-f53b61e1a9dc)
+```scala
+// Definición de la función integracion
+def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  // Calcular el punto medio
+  val xMedio = (a + b) / 2
+  // Aplicar la fórmula de Simpson 1/3
+  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  resultado
+}
+
+// Función para calcular el error absoluto
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido)
+}
+```
+```scala
+def f4(x: Double): Double= (2*x + 1) / (math.pow(x,2)+x)
+integracion(f4,1,2)
+calcularError(1.09861, integracion(f4,1,2))
+```
+
+### Ejercicio 5
+
+![image](https://github.com/user-attachments/assets/c450e198-4795-4389-bd2d-4f5c5fb9863c)
+```scala
+// Definición de la función integracion
+def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  // Calcular el punto medio
+  val xMedio = (a + b) / 2
+  // Aplicar la fórmula de Simpson 1/3
+  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  resultado
+}
+
+// Función para calcular el error absoluto
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido)
+}
+```
+```scala
+def f5(x: Double): Double= math.pow(2.71828,x)
+integracion(f5,0,1)
+calcularError(1.71828, integracion(f5,0,1))
+
+```
+### Ejercicio 6
+
+![image](https://github.com/user-attachments/assets/c2a7c1f8-6eaf-4519-8fb0-7c08932486e0)
+```scala
+// Definición de la función integracion
+def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  // Calcular el punto medio
+  val xMedio = (a + b) / 2
+  // Aplicar la fórmula de Simpson 1/3
+  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  resultado
+}
+
+// Función para calcular el error absoluto
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido)
+}
+```
+```scala
+def f6(x: Double): Double = 1/ math.sqrt(x-1)
+integracion(f6,2,3)
+calcularError(0.828427, integracion(f6,2,3))
+```
+### Ejercicio 7
+
+![image](https://github.com/user-attachments/assets/ff1467eb-9fbc-420d-9584-ac852c2cf313)
+
+```scala
+// Definición de la función integracion
+def integracion(f: Double => Double, a: Double, b: Double): Double = {
+  // Calcular el punto medio
+  val xMedio = (a + b) / 2
+  // Aplicar la fórmula de Simpson 1/3
+  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  resultado
+}
+
+// Función para calcular el error absoluto
+def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
+  math.abs(valorEsperado - valorObtenido)
+}
+```
+```scala
+def f7(x: Double): Double = 1 / (1 + math.pow(x,2))
+integracion(f7,0,1)
+calcularError(0.828427, integracion(f7,0,1))
+```
