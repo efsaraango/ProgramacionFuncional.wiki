@@ -90,9 +90,9 @@ calcularError(7.33, integracion(a,b,f))
 // Definición de la función integracion
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   // Calcular el punto medio
-  val xMedio = (a + b) / 2
+  val xMedio: Double = (a + b) / 2
   // Aplicar la fórmula de Simpson 1/3
-  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  val resultado: Double = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
   resultado
 }
 
@@ -114,9 +114,9 @@ calcularError(7.5, integracion(f, 3 , 5))
 // Definición de la función integracion
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   // Calcular el punto medio
-  val xMedio = (a + b) / 2
+  val xMedio: Double = (a + b) / 2
   // Aplicar la fórmula de Simpson 1/3
-  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  val resultado: Double = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
   resultado
 }
 
@@ -137,9 +137,9 @@ calcularError(8, integracion(f2,0,2))
 // Definición de la función integracion
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   // Calcular el punto medio
-  val xMedio = (a + b) / 2
+  val xMedio: Double = (a + b) / 2
   // Aplicar la fórmula de Simpson 1/3
-  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  val resultado: Double = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
   resultado
 }
 
@@ -160,9 +160,9 @@ calcularError(3.333, integracion(f3,-1,1))
 // Definición de la función integracion
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   // Calcular el punto medio
-  val xMedio = (a + b) / 2
+  val xMedio: Double = (a + b) / 2
   // Aplicar la fórmula de Simpson 1/3
-  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  val resultado: Double = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
   resultado
 }
 
@@ -184,9 +184,9 @@ calcularError(1.09861, integracion(f4,1,2))
 // Definición de la función integracion
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   // Calcular el punto medio
-  val xMedio = (a + b) / 2
+  val xMedio: Double = (a + b) / 2
   // Aplicar la fórmula de Simpson 1/3
-  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  val resultado: Double = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
   resultado
 }
 
@@ -208,9 +208,9 @@ calcularError(1.71828, integracion(f5,0,1))
 // Definición de la función integracion
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   // Calcular el punto medio
-  val xMedio = (a + b) / 2
+  val xMedio: Double = (a + b) / 2
   // Aplicar la fórmula de Simpson 1/3
-  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  val resultado: Double = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
   resultado
 }
 
@@ -232,9 +232,9 @@ calcularError(0.828427, integracion(f6,2,3))
 // Definición de la función integracion
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   // Calcular el punto medio
-  val xMedio = (a + b) / 2
+  val xMedio: Double = (a + b) / 2
   // Aplicar la fórmula de Simpson 1/3
-  val resultado = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
+  val resultado: Double = (b - a) * (f(a) + 4 * f(xMedio) + f(b)) / 6
   resultado
 }
 
